@@ -4,12 +4,10 @@
 # tracks is published as soon as main moves: the gate's job is that only what
 # belongs there is.
 #
-# Dispatched by the global pre-push hook (~/.config/git/hooks/pre-push,
-# core.hooksPath), which runs it only while it is executable, without GIT_DIR,
-# with stdin from /dev/null, and passes the shared lib in PREPUSH_LIB
-# (~/.claude/global-git-hooks/prepush-lib.sh). Nothing builds, so there is no
-# content cache, and every push, plain or full (ship-pr.sh's PREPUSH_FULL=1),
-# runs the whole gate in well under a second:
+# The machine's own pre-push hook runs it, only while it is executable,
+# without GIT_DIR, with stdin from /dev/null, and passes the shared lib in
+# PREPUSH_LIB. Nothing builds, so there is no content cache, and every run,
+# plain or full, is the whole gate, in about a second:
 #
 #   1. Shellcheck over this gate and any tracked *.sh, failing closed where
 #      it isn't installed.
@@ -18,8 +16,7 @@
 #      links, images and raw HTML whole on GitHub, with nothing private in it
 #      (its docstring has the list).
 #
-# gitleaks runs from the global hook on every push, so it isn't here.
-# Bypass with `git push --no-verify` only if you understand why.
+# gitleaks runs from that hook on every push, so it isn't here.
 
 set -eu
 
@@ -27,7 +24,7 @@ set -eu
 # lib's) counts. The check reads HEAD's blobs, so an uncommitted edit to the
 # Markdown changes nothing it says; what runs from the working tree does: this
 # gate, which the lib counts itself, and scripts/.
-# shellcheck disable=SC2329 # prepush-lib.sh calls it
+# shellcheck disable=SC2329 # the shared lib calls it
 gate_irrelevant() {
     case "$1" in
         scripts/*) return 1 ;;
