@@ -4,15 +4,15 @@ Cloud Architect and independent developer shipping native apps across every Appl
 
 ## 📦 Open source
 
-💬 **[AskKit](https://github.com/gregyuzik/AskKit)** — AI chat interface for SwiftUI apps: a complete Ask screen that answers from your app's data, with Apple's Foundation Models on Private Cloud Compute or on the device. A Swift package under the MIT license. iOS, iPadOS, macOS, and visionOS, and it builds for tvOS and watchOS too  
+💬 **[AskKit](https://github.com/gregyuzik/AskKit)** — AI chat interface for SwiftUI apps: a complete Ask screen that answers from your app's data, with Apple's Foundation Models, on the device first and on Private Cloud Compute for what it can't. A Swift package under the MIT license. iOS, iPadOS, macOS, and visionOS, and it builds for tvOS and watchOS too  
 [github.com/gregyuzik/AskKit](https://github.com/gregyuzik/AskKit) · [Latest release](https://github.com/gregyuzik/AskKit/releases/latest)
 
 ## 🚀 Apps
 
-👁️ **[vultyr](https://vultyr.app)** — Is it down? Know before your users do. Service status monitor for 434 cloud services, AI providers, and dev tools across every Apple device. Made for iPhone Duo. iOS, iPadOS, macOS, visionOS, watchOS, and tvOS  
+👁️ **[vultyr](https://vultyr.app)** — Is it down? Know before your users do. Service status monitor for 591 cloud services, AI providers, and dev tools across every Apple device. Made for iPhone Duo. iOS, iPadOS, macOS, visionOS, watchOS, and tvOS  
 [vultyr.app](https://vultyr.app) · [App Store](https://apps.apple.com/app/id6761264004)
 
-🪝 **[Klosyt](https://klosyt.com)** — AI outfit planner. Organize your wardrobe with on-device AI and get weather-smart outfit ideas every morning. Made for iPhone Duo. iOS, iPadOS, macOS, visionOS, and tvOS  
+🪝 **[Klosyt](https://klosyt.com)** — AI outfit planner. Organize your wardrobe with AI and get weather-smart outfit ideas every morning. Made for iPhone Duo. iOS, iPadOS, macOS, visionOS, and tvOS  
 [klosyt.com](https://klosyt.com) · [App Store](https://apps.apple.com/app/klosyt/id6758277603)
 
 🗄️ **[Kabynyt](https://kabynyt.com)** — Collect anything. One app for every collection you own — trading cards, books, vinyl, LEGO, and more, with AI photo identification and barcode scanning. Made for iPhone Duo. iOS, iPadOS, macOS, visionOS, and tvOS  
